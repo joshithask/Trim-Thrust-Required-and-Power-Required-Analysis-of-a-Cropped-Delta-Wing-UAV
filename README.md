@@ -57,7 +57,7 @@ The script also checks that L = W and T<sub>r</sub> = W·C<sub>D</sub>/C<sub>L</
 .
 ├── cropped_delta_uav_performance.m   # MATLAB script (analysis + plots)
 ├── uav_performance_results.csv       # Results table (output of the script)
-├── figures/                          # The 8 result plots
+├── figure/                           # The 8 result plots
 ├── report/                           # Full project report (Word / PDF)
 └── README.md
 ```
@@ -68,7 +68,7 @@ The script also checks that L = W and T<sub>r</sub> = W·C<sub>D</sub>/C<sub>L</
 2. Click **Run**.
 3. The script will:
    - print the geometry values, the verification check, the results table and the key performance points in the Command Window,
-   - save the results to `uav_performance_results.csv`,
+   - save the results to `uav_performance_results.xlsx`,
    - open eight figures.
 
 To change an input, edit the "Given data" section at the top of the script. To sweep a different range, edit `alpha_deg = 0:0.5:12;`.
