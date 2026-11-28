@@ -56,7 +56,7 @@ The script also checks that L = W and T<sub>r</sub> = W·C<sub>D</sub>/C<sub>L</
 ```
 .
 ├── cropped_delta_uav_performance.m   # MATLAB script (analysis + plots)
-├── uav_performance_results.csv       # Results table (output of the script)
+├── uav_performance_results.xlsx      # Results table (output of the script)
 ├── figure/                           # The 8 result plots
 ├── report/                           # Full project report (Word / PDF)
 └── README.md
