@@ -82,11 +82,7 @@ To change an input, edit the "Given data" section at the top of the script. To s
 | Thrust required vs velocity | Power required vs velocity |
 | C<sub>L</sub>/C<sub>D</sub> vs angle of attack | C<sub>L</sub><sup>3/2</sup>/C<sub>D</sub> vs angle of attack |
 
-To show them in this README, add the image files to `figures/` and embed them like this:
 
-```
-![Thrust required vs velocity](figures/thrust_required_vs_velocity.png)
-```
 
 ## Assumptions and limitations
 
