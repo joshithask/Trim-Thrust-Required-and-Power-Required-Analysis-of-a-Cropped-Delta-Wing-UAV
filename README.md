@@ -98,5 +98,5 @@ To show them in this README, add the image files to `figures/` and embed them li
 
 ## Author
 
-Jo
+JOSHITHA S K(9125110024)
 B.E. Aerospace Engineering, KCG College of Technology, Anna University, Chennai
